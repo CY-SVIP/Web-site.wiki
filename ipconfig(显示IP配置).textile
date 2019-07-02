@@ -1,4 +1,5 @@
-例：<pre><code>ipconfig</code></pre>
+例：<pre><code>ipconfig</code></pre>显示IP配置
+
 
 
 <pre><code>ipconfig /all</code></pre>显示本机TCP/IP配置的详细信息；
