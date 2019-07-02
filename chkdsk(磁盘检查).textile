@@ -1,5 +1,4 @@
-例：<pre><code>chkdsk C:/F</code></pre>
-修复C磁盘错误
+例：<pre><code>chkdsk C:/F</code></pre>修复C磁盘错误
 
 ***
 
