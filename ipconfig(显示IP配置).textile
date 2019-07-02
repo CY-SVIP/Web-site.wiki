@@ -1,26 +1,26 @@
 例：<pre><code>ipconfig</code></pre>
 
 
-①<pre><code>ipconfig /all</code></pre>显示本机TCP/IP配置的详细信息；
+<pre><code>ipconfig /all</code></pre>显示本机TCP/IP配置的详细信息；
 
-②<pre><code>ipconfig /release</code></pre>DHCP客户端手工释放IP地址；
+<pre><code>ipconfig /release</code></pre>DHCP客户端手工释放IP地址；
 
-③<pre><code>ipconfig /renew</code></pre>DHCP客户端手工向服务器刷新请求；
+<pre><code>ipconfig /renew</code></pre>DHCP客户端手工向服务器刷新请求；
 
-④<pre><code>ipconfig /flushdns</code></pre>清除本地DNS缓存内容；
+<pre><code>ipconfig /flushdns</code></pre>清除本地DNS缓存内容；
 
-⑤<pre><code>ipconfig /displaydns</code></pre>显示本地DNS内容；
+<pre><code>ipconfig /displaydns</code></pre>显示本地DNS内容；
 
-⑥<pre><code>ipconfig /registerdns</code></pre>DNS客户端手工向服务器进行注册；
+<pre><code>ipconfig /registerdns</code></pre>DNS客户端手工向服务器进行注册；
 
-⑦<pre><code>ipconfig /showclassid</code></pre>显示网络适配器的DHCP类别信息；
+<pre><code>ipconfig /showclassid</code></pre>显示网络适配器的DHCP类别信息；
 
-⑧<pre><code>ipconfig /setclassid</code></pre>设置网络适配器的DHCP类别。
+<pre><code>ipconfig /setclassid</code></pre>设置网络适配器的DHCP类别。
 
-⑨<pre><code>ipconfig /renew “Local Area Connection”</code></pre>更新“本地连接”适配器的由 DHCP 分配 IP 地址的配置
+<pre><code>ipconfig /renew “Local Area Connection”</code></pre>更新“本地连接”适配器的由 DHCP 分配 IP 地址的配置
 
-⑩<pre><code>ipconfig /showclassid Local*</code></pre>显示名称以 Local 开头的所有适配器的 DHCP 类别 ID
+<pre><code>ipconfig /showclassid Local*</code></pre>显示名称以 Local 开头的所有适配器的 DHCP 类别 ID
 
-⑪<pre><code>ipconfig /setclassid “Local Area Connection” TEST</code></pre>将“本地连接”适配器的 DHCP 类别 ID 设置为 TEST
+<pre><code>ipconfig /setclassid “Local Area Connection” TEST</code></pre>将“本地连接”适配器的 DHCP 类别 ID 设置为 TEST
 
-⑫<pre><code>Ipconfig /?</code></pre>参数查询
+<pre><code>Ipconfig /?</code></pre>参数查询
