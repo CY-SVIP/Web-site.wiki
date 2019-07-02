@@ -1,5 +1,5 @@
 显示IP配置：<pre><code>ipconfig</code></pre>
-
+________________________
 <pre><code>ipconfig /all</code></pre>显示本机TCP/IP配置的详细信息；
 
 <pre><code>ipconfig /release</code></pre>DHCP客户端手工释放IP地址；
