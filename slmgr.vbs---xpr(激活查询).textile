@@ -1,1 +1,0 @@
-<pre><code>slmgr.vbs -xpr</code></pre>
